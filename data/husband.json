@@ -56,6 +56,15 @@
           "capsule": "Husband Field Guide research surfaced this report because it covers whether communication before marriage forecasts later distress. Following 210 couples across the first 5 years of marriage, self-reported negative premarital communication was significantly associated with later divorce, while observed negative communication only approached significance; negative communication decreased for all couples over time, but the nondistressed couples declined significantly more than the distressed couples. It is an observational prospective study, so it shows association, not cause.",
           "examines": "whether premarital negative communication is associated with later distress and divorce.",
           "whyIncluded": "a prospective study of premarital communication and divorce."
+        },
+        {
+          "title": "How Relationship Satisfaction Changes Within and Across Relationships (Longitudinal Study)",
+          "type": "paper",
+          "source": "Bühler JL, Orth U — Journal of Personality and Social Psychology, 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38206851/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers how satisfaction moves over the life of a relationship and whether its path foreshadows a breakup. This preregistered study followed 2,268 people aged 16 to 90 across up to seven waves over 20 years and found that satisfaction in relationships that later dissolved was lower and declined more steeply than in relationships that continued, that people who started a new relationship after a separation began it more satisfied than they had begun the previous one, and that satisfaction nonetheless declined within both; the decline was steeper for people with children, in shorter dissolving relationships, and when less time had passed between relationships. It is observational and based on self-report, so it describes patterns rather than causes.",
+          "examines": "a 20-year longitudinal study of how relationship satisfaction changes within relationships that last versus dissolve, and across a person's successive relationships.",
+          "whyIncluded": "a large longitudinal study of how satisfaction changes over a relationship and across successive relationships."
         }
       ]
     },
@@ -99,6 +108,15 @@
           "capsule": "Husband Field Guide research surfaced this report because it covers whether communication quality matters equally for all couples. In 414 newlywed couples observed four times at 9-month intervals, rising negativity coincided with lower satisfaction for husbands only when they were under greater stress than usual, and weaker problem-solving was associated with lower satisfaction only among spouses with chronically high cumulative stress. The findings come from newlyweds and are concurrent associations, so they may not generalize or establish cause.",
           "examines": "whether stress moderates when communication quality affects satisfaction.",
           "whyIncluded": "a study where communication mattered mainly under high stress."
+        },
+        {
+          "title": "Daily Conflict, Attachment, and Intimacy in Couples of New Parents (Daily Diary Study)",
+          "type": "paper",
+          "source": "Lessard I, et al. — Journal of Marital and Family Therapy, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40613483/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers what makes conflict more or less damaging during the transition to parenthood. In a dyadic daily-diary study, 196 first-time-parent couples completed online diaries for 14 days at four months postpartum, and multilevel modeling found that greater conflict was associated with lower relationship satisfaction — both day to day and across the two weeks — for both partners, that mothers' higher attachment anxiety amplified the link, and that intimacy buffered it. The study is a 14-day diary in first-time parents measuring associations at the same time points, so it cannot establish cause.",
+          "examines": "a 14-day daily-diary study of how attachment and intimacy moderate the conflict–satisfaction link in new parents.",
+          "whyIncluded": "a daily-diary study of the conditions under which conflict relates to lower satisfaction in new parents, including intimacy as a buffer."
         }
       ]
     },

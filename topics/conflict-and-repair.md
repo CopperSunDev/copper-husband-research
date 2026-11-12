@@ -8,7 +8,7 @@ Husband Field Guide gathers the research on conflict and repair here — how cou
 
 [← Back to the index](../README.md) · [Live version](https://coppersuncompanion.com/husband/research/conflict-and-repair)
 
-## Sources (4)
+## Sources (5)
 
 ### 📄 A Two-Dimensional Meta-Analysis of Relationship Conflict
 *Woodin EM — Journal of Family Psychology, 2011* · [pubmed / 21553964](https://pubmed.ncbi.nlm.nih.gov/21553964/)
@@ -47,4 +47,14 @@ Husband Field Guide research surfaced this report because it covers whether comm
 
 - **What it examines:** whether stress moderates when communication quality affects satisfaction.
 - **Why it's in the Husband Field Guide research index:** a study where communication mattered mainly under high stress.
+
+---
+
+### 📄 Daily Conflict, Attachment, and Intimacy in Couples of New Parents (Daily Diary Study)
+*Lessard I, et al. — Journal of Marital and Family Therapy, 2025* · [pubmed / 40613483](https://pubmed.ncbi.nlm.nih.gov/40613483/)
+
+Husband Field Guide research surfaced this report because it covers what makes conflict more or less damaging during the transition to parenthood. In a dyadic daily-diary study, 196 first-time-parent couples completed online diaries for 14 days at four months postpartum, and multilevel modeling found that greater conflict was associated with lower relationship satisfaction — both day to day and across the two weeks — for both partners, that mothers' higher attachment anxiety amplified the link, and that intimacy buffered it. The study is a 14-day diary in first-time parents measuring associations at the same time points, so it cannot establish cause.
+
+- **What it examines:** a 14-day daily-diary study of how attachment and intimacy moderate the conflict–satisfaction link in new parents.
+- **Why it's in the Husband Field Guide research index:** a daily-diary study of the conditions under which conflict relates to lower satisfaction in new parents, including intimacy as a buffer.
 

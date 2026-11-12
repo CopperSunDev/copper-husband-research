@@ -8,7 +8,7 @@ Husband Field Guide gathers the longitudinal research on what predicts a lasting
 
 [← Back to the index](../README.md) · [Live version](https://coppersuncompanion.com/husband/research/what-predicts-a-lasting-marriage)
 
-## Sources (5)
+## Sources (6)
 
 ### 📄 Machine Learning and the Predictors of Relationship Quality
 *Joel S, et al. — PNAS, 2020* · [pubmed / 32719123](https://pubmed.ncbi.nlm.nih.gov/32719123/)
@@ -57,4 +57,14 @@ Husband Field Guide research surfaced this report because it covers whether comm
 
 - **What it examines:** whether premarital negative communication is associated with later distress and divorce.
 - **Why it's in the Husband Field Guide research index:** a prospective study of premarital communication and divorce.
+
+---
+
+### 📄 How Relationship Satisfaction Changes Within and Across Relationships (Longitudinal Study)
+*Bühler JL, Orth U — Journal of Personality and Social Psychology, 2024* · [pubmed / 38206851](https://pubmed.ncbi.nlm.nih.gov/38206851/)
+
+Husband Field Guide research surfaced this report because it covers how satisfaction moves over the life of a relationship and whether its path foreshadows a breakup. This preregistered study followed 2,268 people aged 16 to 90 across up to seven waves over 20 years and found that satisfaction in relationships that later dissolved was lower and declined more steeply than in relationships that continued, that people who started a new relationship after a separation began it more satisfied than they had begun the previous one, and that satisfaction nonetheless declined within both; the decline was steeper for people with children, in shorter dissolving relationships, and when less time had passed between relationships. It is observational and based on self-report, so it describes patterns rather than causes.
+
+- **What it examines:** a 20-year longitudinal study of how relationship satisfaction changes within relationships that last versus dissolve, and across a person's successive relationships.
+- **Why it's in the Husband Field Guide research index:** a large longitudinal study of how satisfaction changes over a relationship and across successive relationships.
 
