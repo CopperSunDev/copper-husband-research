@@ -8,7 +8,7 @@ Husband Field Guide gathers the research on gratitude and appreciation here — 
 
 [← Back to the index](../README.md) · [Live version](https://coppersuncompanion.com/husband/research/gratitude-and-appreciation)
 
-## Sources (5)
+## Sources (6)
 
 ### 📄 Gratitude and Successful Partner Change
 *Sisson NM, et al. — Personality and Social Psychology Bulletin, 2025* · [pubmed / 38682755](https://pubmed.ncbi.nlm.nih.gov/38682755/)
@@ -57,4 +57,14 @@ Husband Field Guide research surfaced this report because it covers whether deli
 
 - **What it examines:** whether a gratitude-expression intervention increases couples' time together.
 - **Why it's in the Husband Field Guide research index:** a randomized field experiment on expressing gratitude.
+
+---
+
+### 📄 Gratitude and Relationship Formation in Everyday Life
+*Algoe SB, et al. — Emotion, 2008* · [pubmed / 18540759](https://pubmed.ncbi.nlm.nih.gov/18540759/)
+
+Husband Field Guide research surfaced this report because it covers how everyday gratitude relates to forming and maintaining relationships. Following college sorority members through a week of gift-giving from older to new members in 2008, perceptions that a benefactor had been responsive predicted gratitude for the benefit received, and gratitude recorded during the week predicted the quality of the relationship the members reported at the end of the week and again a month later. It is an observational study in one real-world setting, so it shows association rather than cause.
+
+- **What it examines:** how perceived responsiveness and everyday gratitude relate to relationship formation over a week and a month.
+- **Why it's in the Husband Field Guide research index:** a naturalistic study of gratitude and relationship formation.
 

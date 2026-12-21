@@ -203,6 +203,15 @@
           "capsule": "Husband Field Guide research surfaced this report because it covers whether deliberately expressing gratitude changes daily behavior. In a 5-week randomized field experiment with daily couple reports, partners randomly assigned to a gratitude-expression plan spent more time physically together in everyday life than a control group, an effect explained by the increase in expressed gratitude. As a randomized experiment it supports a causal reading, though it measured time together rather than relationship quality directly.",
           "examines": "whether a gratitude-expression intervention increases couples' time together.",
           "whyIncluded": "a randomized field experiment on expressing gratitude."
+        },
+        {
+          "title": "Gratitude and Relationship Formation in Everyday Life",
+          "type": "paper",
+          "source": "Algoe SB, et al. — Emotion, 2008",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18540759/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers how everyday gratitude relates to forming and maintaining relationships. Following college sorority members through a week of gift-giving from older to new members in 2008, perceptions that a benefactor had been responsive predicted gratitude for the benefit received, and gratitude recorded during the week predicted the quality of the relationship the members reported at the end of the week and again a month later. It is an observational study in one real-world setting, so it shows association rather than cause.",
+          "examines": "how perceived responsiveness and everyday gratitude relate to relationship formation over a week and a month.",
+          "whyIncluded": "a naturalistic study of gratitude and relationship formation."
         }
       ]
     },
@@ -255,6 +264,58 @@
           "capsule": "Husband Field Guide research surfaced this report because it covers a counterintuitive finding about sharing housework. Using National Survey of Families and Households data collected in the 1990s, couples with a more traditional, gender-typical division of housework reported higher sexual frequency, and men doing more of the traditionally female 'core' chores was associated with less frequent sex — contrary to the idea that sharing housework boosts intimacy. The data are observational and decades old, so they may not reflect couples today.",
           "examines": "the association between housework division and sexual frequency.",
           "whyIncluded": "an older study with a finding that runs counter to the fairness literature."
+        },
+        {
+          "title": "Feeling Appreciated and the Division of Household Labor",
+          "type": "paper",
+          "source": "Gordon AM, et al. — Psychological Science, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35819837/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers whether feeling appreciated changes how an unequal division of labor relates to satisfaction. Across three samples of people cohabiting during the COVID-19 pandemic (N = 2,193, including 476 couples), doing more of the household labor and perceiving the division as unfair was associated with lower satisfaction, but that association disappeared when people felt appreciated by their partner; feeling appreciated also appeared to offset the costs of doing less, and the pattern held across gender, employment status, age, socioeconomic status, and relationship length. The samples are observational, so they show association rather than cause.",
+          "examines": "whether feeling appreciated buffers the link between an unequal division of household labor and relationship satisfaction.",
+          "whyIncluded": "a three-sample study of appreciation and the division of household labor."
+        }
+      ]
+    },
+    {
+      "slug": "everyday-habits-that-strengthen-a-marriage",
+      "title": "Everyday Habits That Strengthen a Marriage",
+      "question": "What everyday habits does research link to a stronger marriage?",
+      "sources": [
+        {
+          "title": "Facing Stress as a Team: Dyadic Coping Meta-Analysis",
+          "type": "paper",
+          "source": "Falconier MK, et al. — Clinical Psychology Review, 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26295276/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers how couples who face stress together relate to relationship satisfaction. This meta-analysis pooled 72 independent samples from 57 reports, a combined 17,856 participants, and found total dyadic coping — partners communicating stress and helping each other cope — was associated with relationship satisfaction at an aggregated correlation of .45, consistently across gender, age, relationship length, education, and nationality, with positive forms of dyadic coping a stronger correlate than negative forms. It pools correlational studies, so it describes association rather than cause.",
+          "examines": "how partners coping with stress together relates to relationship satisfaction across many studies.",
+          "whyIncluded": "a meta-analysis of dyadic coping and relationship satisfaction."
+        },
+        {
+          "title": "Responding to a Partner's Good News (Capitalization)",
+          "type": "paper",
+          "source": "Gable SL, et al. — Journal of Personality and Social Psychology, 2004",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15301629/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers how partners respond when one shares good news. Across 4 studies, sharing personal positive events with others was associated with higher daily positive affect and well-being beyond the event itself, and close relationships in which a partner typically responded actively and enthusiastically — rather than passively or dismissively — were associated with higher relationship well-being, including intimacy and daily marital satisfaction. The studies are correlational and based on self-report, so they describe associations rather than cause.",
+          "examines": "how responding actively and enthusiastically to a partner's good news relates to relationship well-being.",
+          "whyIncluded": "a foundational set of studies on capitalization, responding to a partner's good news."
+        },
+        {
+          "title": "Novel Shared Activities and Relationship Quality",
+          "type": "paper",
+          "source": "Aron A, et al. — Journal of Personality and Social Psychology, 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10707334/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers whether doing novel things together relates to relationship quality. Using a questionnaire study, a door-to-door survey, and 3 laboratory experiments, couples randomly assigned to a 7-minute novel and arousing task reported greater increases in relationship quality from before to after than couples given a more mundane task, and a no-activity control indicated the gain was due to the novel task; the survey data linked reported exciting shared activities to satisfaction, mediated by lower relationship boredom. The experiments use brief laboratory tasks, so extending them to everyday life is a limitation.",
+          "examines": "whether shared novel and arousing activities relate to experienced relationship quality.",
+          "whyIncluded": "experiments and surveys on novel shared activities and relationship quality."
+        },
+        {
+          "title": "Shared Laughter and Relationship Well-Being",
+          "type": "paper",
+          "source": "Kurtz LE, Algoe SB — Personal Relationships, 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26957946/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers how laughing together relates to a couple's well-being. Coding the spontaneous laughter of 71 heterosexual romantic couples during a recorded conversation about how they first met, the proportion of the conversation spent laughing simultaneously with the partner was uniquely associated with higher global relationship quality, closeness, and perceived social support, while controlling for all other laughter present. It is a single, small, cross-sectional sample, so it shows association rather than cause, and the evidence base for shared laughter is limited.",
+          "examines": "how the share of simultaneous, shared laughter relates to relationship quality, closeness, and support.",
+          "whyIncluded": "a study of shared laughter as a behavioral marker of relationship well-being."
         }
       ]
     }

@@ -4,15 +4,16 @@ Husband Field Guide curates the research behind a strong marriage — the longit
 
 > **Educational information, not professional advice.** This is a curated summary of published research for general information. It is not counseling, therapy, medical, or legal advice, and not a recommendation for your relationship. Research describes averages, not individuals — consider a qualified professional for your own situation. Husband Field Guide and Copper Sun Content and Creative, LLC are not counselors or therapists; individual results vary.
 
-The curated research behind **[Husband Field Guide](https://coppersuncompanion.com/husband)** — **24 primary sources** across 5 topics, each verified by fetching the source and annotated with what it actually found. Live, linked version: <https://coppersuncompanion.com/husband/research>.
+The curated research behind **[Husband Field Guide](https://coppersuncompanion.com/husband)** — **30 primary sources** across 6 topics, each verified by fetching the source and annotated with what it actually found. Live, linked version: <https://coppersuncompanion.com/husband/research>.
 
 ## Topics
 
 - [What Predicts a Lasting Marriage](topics/what-predicts-a-lasting-marriage.md) — 6 sources: What do long-term studies find predicts whether a marriage stays satisfying and stable?
 - [Conflict and Repair](topics/conflict-and-repair.md) — 5 sources: What does research find about how couples handle conflict, and what it predicts?
 - [Responsiveness and Everyday Connection](topics/responsiveness-and-everyday-connection.md) — 3 sources: What does research find about everyday responsiveness and connection between partners?
-- [Gratitude and Appreciation](topics/gratitude-and-appreciation.md) — 5 sources: What does research find about gratitude and appreciation between partners?
-- [Fairness and the Division of Labor](topics/fairness-and-the-division-of-labor.md) — 5 sources: What does research find about the division of labor, fairness, and relationship satisfaction?
+- [Gratitude and Appreciation](topics/gratitude-and-appreciation.md) — 6 sources: What does research find about gratitude and appreciation between partners?
+- [Fairness and the Division of Labor](topics/fairness-and-the-division-of-labor.md) — 6 sources: What does research find about the division of labor, fairness, and relationship satisfaction?
+- [Everyday Habits That Strengthen a Marriage](topics/everyday-habits-that-strengthen-a-marriage.md) — 4 sources: What everyday habits does research link to a stronger marriage?
 
 ## How this index is built
 

@@ -8,7 +8,7 @@ Husband Field Guide gathers the research on fairness and the division of househo
 
 [← Back to the index](../README.md) · [Live version](https://coppersuncompanion.com/husband/research/fairness-and-the-division-of-labor)
 
-## Sources (5)
+## Sources (6)
 
 ### 📄 The Cognitive Dimension of Household Labor: A Systematic Review
 *Reich-Stiebert N, et al. — Sex Roles, 2023* · [pubmed / 37283733](https://pubmed.ncbi.nlm.nih.gov/37283733/)
@@ -57,4 +57,14 @@ Husband Field Guide research surfaced this report because it covers a counterint
 
 - **What it examines:** the association between housework division and sexual frequency.
 - **Why it's in the Husband Field Guide research index:** an older study with a finding that runs counter to the fairness literature.
+
+---
+
+### 📄 Feeling Appreciated and the Division of Household Labor
+*Gordon AM, et al. — Psychological Science, 2022* · [pubmed / 35819837](https://pubmed.ncbi.nlm.nih.gov/35819837/)
+
+Husband Field Guide research surfaced this report because it covers whether feeling appreciated changes how an unequal division of labor relates to satisfaction. Across three samples of people cohabiting during the COVID-19 pandemic (N = 2,193, including 476 couples), doing more of the household labor and perceiving the division as unfair was associated with lower satisfaction, but that association disappeared when people felt appreciated by their partner; feeling appreciated also appeared to offset the costs of doing less, and the pattern held across gender, employment status, age, socioeconomic status, and relationship length. The samples are observational, so they show association rather than cause.
+
+- **What it examines:** whether feeling appreciated buffers the link between an unequal division of household labor and relationship satisfaction.
+- **Why it's in the Husband Field Guide research index:** a three-sample study of appreciation and the division of household labor.
 
