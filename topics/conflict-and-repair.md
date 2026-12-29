@@ -8,7 +8,7 @@ Husband Field Guide gathers the research on conflict and repair here — how cou
 
 [← Back to the index](../README.md) · [Live version](https://coppersuncompanion.com/husband/research/conflict-and-repair)
 
-## Sources (5)
+## Sources (12)
 
 ### 📄 A Two-Dimensional Meta-Analysis of Relationship Conflict
 *Woodin EM — Journal of Family Psychology, 2011* · [pubmed / 21553964](https://pubmed.ncbi.nlm.nih.gov/21553964/)
@@ -57,4 +57,74 @@ Husband Field Guide research surfaced this report because it covers what makes c
 
 - **What it examines:** a 14-day daily-diary study of how attachment and intimacy moderate the conflict–satisfaction link in new parents.
 - **Why it's in the Husband Field Guide research index:** a daily-diary study of the conditions under which conflict relates to lower satisfaction in new parents, including intimacy as a buffer.
+
+---
+
+### 📄 Apologies, Sincerity, and Forgiveness in Couples
+*Schumann K — Journal of Social and Personal Relationships, 2012* · [doi / 10.1177/0265407512448277](https://doi.org/10.1177/0265407512448277)
+
+Husband Field Guide research surfaced this report because it covers when an apology leads to forgiveness between partners. In 60 married or cohabiting couples who kept daily diaries, apologies predicted forgiveness only among people who were highly satisfied with the relationship; more satisfied people also rated their partner's apologies as more sincere, and rated sincerity predicted forgiveness. The sample is small and the ratings are self-reported.
+
+- **What it examines:** whether apologies predict forgiveness and how sincerity fits in.
+- **Why it's in the Husband Field Guide research index:** a diary study of real apologies between partners.
+
+---
+
+### 📄 How Apologies Promote Forgiveness: An Experiment
+*Forster DE, et al. — Scientific Reports, 2021* · [pubmed / 34162912](https://pubmed.ncbi.nlm.nih.gov/34162912/)
+
+Husband Field Guide research surfaced this report because it covers why apologies work. In an online experiment, 971 adults received an insulting comment on an essay from someone they believed was another participant; an apology, which came with a small payment, increased forgiveness, partly by raising how much they valued that person. The effect was weaker when the person was already valued, and the authors say the study cannot show how apologies work in close relationships.
+
+- **What it examines:** whether apologies increase forgiveness by signaling relationship value.
+- **Why it's in the Husband Field Guide research index:** a randomized experiment on how apologies work.
+
+---
+
+### 📄 Forgiveness and Later Conflict Resolution in Marriage
+*Fincham FD, et al. — Journal of Family Psychology, 2007* · [pubmed / 17874941](https://pubmed.ncbi.nlm.nih.gov/17874941/)
+
+Husband Field Guide research surfaced this report because it covers whether forgiveness comes before better conflict resolution. In married couples followed for 12 months, wives' goodwill toward their husbands after a hurt predicted husbands' later reports of better conflict resolution, while no measure of husbands' forgiveness predicted wives' later reports. The pattern held apart from marital satisfaction and how deep the hurt was, but the reports are observational.
+
+- **What it examines:** whether forgiveness predicts conflict resolution a year later.
+- **Why it's in the Husband Field Guide research index:** a longitudinal study with different results for wives and husbands.
+
+---
+
+### 📄 Forgiveness and Repeated Hurts in Newlyweds
+*McNulty JK — Journal of Family Psychology, 2010* · [pubmed / 21171779](https://pubmed.ncbi.nlm.nih.gov/21171779/)
+
+Husband Field Guide research surfaced this report because it covers a possible cost of forgiving. In a 7-day diary study of newlyweds, spouses were more likely to report that their partner did something hurtful on days after they had forgiven an earlier hurt than on days after they had not. It covers one week, relies on one partner's report, and is observational.
+
+- **What it examines:** whether forgiving is followed by further hurtful behavior.
+- **Why it's in the Husband Field Guide research index:** an adverse finding that complicates the picture of forgiveness.
+
+---
+
+### 📄 Forgiveness and Pushing for Change
+*Russell VM, et al. — Journal of Family Psychology, 2018* · [pubmed / 29708364](https://pubmed.ncbi.nlm.nih.gov/29708364/)
+
+Husband Field Guide research surfaced this report because it covers whether pushing for change alters what follows forgiveness. In 2 studies, an experiment with emerging-adult couples and a 4-year study of newlyweds, forgiveness was followed by fewer hurts or more compromise among people who demanded more change from their partner, and by less favorable outcomes among those who demanded less. The behavior studied was direct and oppositional rather than a gentle request, it was measured rather than assigned, and the authors limit the finding to couples who were not distressed.
+
+- **What it examines:** whether direct demands for change alter what follows forgiveness.
+- **Why it's in the Husband Field Guide research index:** a pair of studies on forgiveness and pushing for change.
+
+---
+
+### 📄 Forgiveness and Continued Aggression in Marriage
+*McNulty JK — Personality and Social Psychology Bulletin, 2011* · [pubmed / 21558557](https://pubmed.ncbi.nlm.nih.gov/21558557/)
+
+Husband Field Guide research surfaced this report because it covers what happens to aggression over time when a spouse tends to forgive. In newlywed couples followed over the first 4 years of marriage, psychological and physical aggression toward more forgiving spouses stayed at the same level, while it declined toward spouses who were less forgiving. The design is observational, so forgiveness may not be the cause, and the author describes forgiveness as not a panacea.
+
+- **What it examines:** whether a tendency to forgive relates to a partner's aggression over 4 years.
+- **Why it's in the Husband Field Guide research index:** an adverse finding with safety implications.
+
+---
+
+### 📄 Forgiveness, Amends, and Self-Respect
+*Luchies LB, et al. — Journal of Personality and Social Psychology, 2010* · [pubmed / 20438221](https://pubmed.ncbi.nlm.nih.gov/20438221/)
+
+Husband Field Guide research surfaced this report because it covers how forgiving affects the person who forgives. Across 4 studies, two longitudinal and two experimental, forgiving went with higher self-respect and a clearer sense of self when the other person had made amends or signaled safety, and with lower self-respect when they had not. The studies used different kinds of offenses and measures, so the size of the effect in a given marriage is unknown.
+
+- **What it examines:** whether amends change how forgiving affects self-respect.
+- **Why it's in the Husband Field Guide research index:** a study showing that the effects of forgiving depend on amends.
 

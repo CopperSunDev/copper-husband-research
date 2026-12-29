@@ -3,7 +3,7 @@
   "indexName": "Relationship Research",
   "liveUrl": "https://coppersuncompanion.com/husband/research",
   "appUrl": "https://coppersuncompanion.com/husband",
-  "lastVerified": "November 2026",
+  "lastVerified": "December 2026",
   "healthDomain": true,
   "generated": "derived from canonical config; do not hand-edit",
   "topics": [
@@ -117,6 +117,69 @@
           "capsule": "Husband Field Guide research surfaced this report because it covers what makes conflict more or less damaging during the transition to parenthood. In a dyadic daily-diary study, 196 first-time-parent couples completed online diaries for 14 days at four months postpartum, and multilevel modeling found that greater conflict was associated with lower relationship satisfaction — both day to day and across the two weeks — for both partners, that mothers' higher attachment anxiety amplified the link, and that intimacy buffered it. The study is a 14-day diary in first-time parents measuring associations at the same time points, so it cannot establish cause.",
           "examines": "a 14-day daily-diary study of how attachment and intimacy moderate the conflict–satisfaction link in new parents.",
           "whyIncluded": "a daily-diary study of the conditions under which conflict relates to lower satisfaction in new parents, including intimacy as a buffer."
+        },
+        {
+          "title": "Apologies, Sincerity, and Forgiveness in Couples",
+          "type": "paper",
+          "source": "Schumann K — Journal of Social and Personal Relationships, 2012",
+          "url": "https://doi.org/10.1177/0265407512448277",
+          "capsule": "Husband Field Guide research surfaced this report because it covers when an apology leads to forgiveness between partners. In 60 married or cohabiting couples who kept daily diaries, apologies predicted forgiveness only among people who were highly satisfied with the relationship; more satisfied people also rated their partner's apologies as more sincere, and rated sincerity predicted forgiveness. The sample is small and the ratings are self-reported.",
+          "examines": "whether apologies predict forgiveness and how sincerity fits in.",
+          "whyIncluded": "a diary study of real apologies between partners."
+        },
+        {
+          "title": "How Apologies Promote Forgiveness: An Experiment",
+          "type": "paper",
+          "source": "Forster DE, et al. — Scientific Reports, 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34162912/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers why apologies work. In an online experiment, 971 adults received an insulting comment on an essay from someone they believed was another participant; an apology, which came with a small payment, increased forgiveness, partly by raising how much they valued that person. The effect was weaker when the person was already valued, and the authors say the study cannot show how apologies work in close relationships.",
+          "examines": "whether apologies increase forgiveness by signaling relationship value.",
+          "whyIncluded": "a randomized experiment on how apologies work."
+        },
+        {
+          "title": "Forgiveness and Later Conflict Resolution in Marriage",
+          "type": "paper",
+          "source": "Fincham FD, et al. — Journal of Family Psychology, 2007",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17874941/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers whether forgiveness comes before better conflict resolution. In married couples followed for 12 months, wives' goodwill toward their husbands after a hurt predicted husbands' later reports of better conflict resolution, while no measure of husbands' forgiveness predicted wives' later reports. The pattern held apart from marital satisfaction and how deep the hurt was, but the reports are observational.",
+          "examines": "whether forgiveness predicts conflict resolution a year later.",
+          "whyIncluded": "a longitudinal study with different results for wives and husbands."
+        },
+        {
+          "title": "Forgiveness and Repeated Hurts in Newlyweds",
+          "type": "paper",
+          "source": "McNulty JK — Journal of Family Psychology, 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21171779/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers a possible cost of forgiving. In a 7-day diary study of newlyweds, spouses were more likely to report that their partner did something hurtful on days after they had forgiven an earlier hurt than on days after they had not. It covers one week, relies on one partner's report, and is observational.",
+          "examines": "whether forgiving is followed by further hurtful behavior.",
+          "whyIncluded": "an adverse finding that complicates the picture of forgiveness."
+        },
+        {
+          "title": "Forgiveness and Pushing for Change",
+          "type": "paper",
+          "source": "Russell VM, et al. — Journal of Family Psychology, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29708364/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers whether pushing for change alters what follows forgiveness. In 2 studies, an experiment with emerging-adult couples and a 4-year study of newlyweds, forgiveness was followed by fewer hurts or more compromise among people who demanded more change from their partner, and by less favorable outcomes among those who demanded less. The behavior studied was direct and oppositional rather than a gentle request, it was measured rather than assigned, and the authors limit the finding to couples who were not distressed.",
+          "examines": "whether direct demands for change alter what follows forgiveness.",
+          "whyIncluded": "a pair of studies on forgiveness and pushing for change."
+        },
+        {
+          "title": "Forgiveness and Continued Aggression in Marriage",
+          "type": "paper",
+          "source": "McNulty JK — Personality and Social Psychology Bulletin, 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21558557/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers what happens to aggression over time when a spouse tends to forgive. In newlywed couples followed over the first 4 years of marriage, psychological and physical aggression toward more forgiving spouses stayed at the same level, while it declined toward spouses who were less forgiving. The design is observational, so forgiveness may not be the cause, and the author describes forgiveness as not a panacea.",
+          "examines": "whether a tendency to forgive relates to a partner's aggression over 4 years.",
+          "whyIncluded": "an adverse finding with safety implications."
+        },
+        {
+          "title": "Forgiveness, Amends, and Self-Respect",
+          "type": "paper",
+          "source": "Luchies LB, et al. — Journal of Personality and Social Psychology, 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20438221/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers how forgiving affects the person who forgives. Across 4 studies, two longitudinal and two experimental, forgiving went with higher self-respect and a clearer sense of self when the other person had made amends or signaled safety, and with lower self-respect when they had not. The studies used different kinds of offenses and measures, so the size of the effect in a given marriage is unknown.",
+          "examines": "whether amends change how forgiving affects self-respect.",
+          "whyIncluded": "a study showing that the effects of forgiving depend on amends."
         }
       ]
     },
@@ -316,6 +379,128 @@
           "capsule": "Husband Field Guide research surfaced this report because it covers how laughing together relates to a couple's well-being. Coding the spontaneous laughter of 71 heterosexual romantic couples during a recorded conversation about how they first met, the proportion of the conversation spent laughing simultaneously with the partner was uniquely associated with higher global relationship quality, closeness, and perceived social support, while controlling for all other laughter present. It is a single, small, cross-sectional sample, so it shows association rather than cause, and the evidence base for shared laughter is limited.",
           "examines": "how the share of simultaneous, shared laughter relates to relationship quality, closeness, and support.",
           "whyIncluded": "a study of shared laughter as a behavioral marker of relationship well-being."
+        }
+      ]
+    },
+    {
+      "slug": "phones-and-attention",
+      "title": "Phones and Attention",
+      "question": "What does research find about phone use between partners?",
+      "sources": [
+        {
+          "title": "Daily Technology Interruptions and Relational Well-Being",
+          "type": "paper",
+          "source": "McDaniel BT, Drouin M — Computers in Human Behavior, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32831467/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers how technology interruptions relate to a couple's day. In 173 couples with a child aged 5 or younger who completed daily surveys for 14 days, on days when a person noticed more technology interruptions than usual they felt worse about the relationship, reported more conflict over technology, rated time together as less positive, and had a lower mood, with no significant differences between women and men. The reports are self-perceptions collected on the same days, so the study cannot show which came first.",
+          "examines": "whether daily technology interruptions track with how partners feel about the relationship that day.",
+          "whyIncluded": "a two-week daily diary study with reports from both partners."
+        },
+        {
+          "title": "Measured Phone Use During Time With a Partner",
+          "type": "paper",
+          "source": "McDaniel BT, et al. — Human Behavior and Emerging Technologies, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41346411/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers how much people use a phone around a partner when phone use is tracked rather than recalled. In 247 parents of infants followed with phone tracking and nightly diaries for 8 days, participants used their phone during 27% of the time they spent around their partner, and 86% used it around their partner every day; a person's own use around the partner predicted their own lower satisfaction, but the effect was significant only for women, who made up 75% of the sample. Time around the partner was self-reported, the design is observational, and only 62 men took part.",
+          "examines": "tracked phone use around a partner and its link to satisfaction.",
+          "whyIncluded": "a study that measured phone use directly instead of relying on memory."
+        },
+        {
+          "title": "Technology Interference, Conflict, and Couple Satisfaction in Parents",
+          "type": "paper",
+          "source": "McDaniel BT, et al. — Computers in Human Behavior, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31649418/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers how technology interruptions relate to conflict and co-parenting. Using reports from both partners in two samples of 182 and 239 couples with children, the authors found that more interruptions related to more conflict over technology, and that more conflict in turn related to lower relationship satisfaction and poorer views of co-parenting. The links are correlational, so dissatisfied couples may also turn to devices more.",
+          "examines": "how technology interruptions, conflict, and satisfaction relate in couples.",
+          "whyIncluded": "a two-sample dyadic study that points to conflict as the connecting step."
+        },
+        {
+          "title": "Responses to a Partner's Phone Use: A Daily Diary Study",
+          "type": "paper",
+          "source": "Carnelley KB, et al. — Journal of Personality, 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40776739/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers how people react on days they feel ignored for a phone. In a diary study of 196 people in relationships, satisfaction was lower and anger was higher on days people felt their partner was on the phone more. Attachment anxiety did not change the link with satisfaction, but lower self-esteem and lower mood on those days appeared in people higher in attachment anxiety. The sample was mostly women and the measures were self-reported, so the study does not test cause.",
+          "examines": "daily reactions to a partner's phone use and how they differ by attachment.",
+          "whyIncluded": "a diary study of how reactions differ by attachment."
+        },
+        {
+          "title": "Texting and Satisfaction in Long-Distance and Nearby Couples",
+          "type": "paper",
+          "source": "Holtzman S, et al. — Journal of Social and Personal Relationships, 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34924671/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers when phones may connect partners instead of interrupting them. In a survey of 647 unmarried students aged 18 to 25 in relationships, more frequent and responsive texting predicted higher satisfaction in long-distance relationships but not in nearby ones, while more frequent voice calls went with higher satisfaction in nearby relationships. It is a one-time survey that left out married people, so it may not apply to them.",
+          "examines": "how texting, calls, and video relate to satisfaction by distance.",
+          "whyIncluded": "a study in which phone contact between partners related to higher satisfaction."
+        }
+      ]
+    },
+    {
+      "slug": "affection-and-touch",
+      "title": "Affection and Touch",
+      "question": "What does research find about affection and touch between partners?",
+      "sources": [
+        {
+          "title": "Affectionate Touch Before and During Conflict",
+          "type": "paper",
+          "source": "Jakubiak BK, Feeney BC — Personality and Social Psychology Bulletin, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35078290/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers whether touch changes how couples handle a disagreement. Across 3 experiments, one with couples in a real conflict discussion and two using imagined conflicts, touching before and during the discussion led to more constructive behavior and less stress than not touching. The sessions were brief and the couples had agreed to take part, so the findings may not extend to serious or ongoing conflict.",
+          "examines": "whether a brief touch instruction changes conflict behavior and stress.",
+          "whyIncluded": "a set of experiments, which allows a causal reading within the lab setting."
+        },
+        {
+          "title": "Affectionate Touch and Shared Positive Activities",
+          "type": "paper",
+          "source": "Jakubiak BK, et al. — Personality and Social Psychology Bulletin, 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35440257/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers whether affection leads couples to enjoy more time together. In a diary study of married couples, more affectionate touch on 1 day predicted more shared positive activities that day and later. In a follow-up experiment, a short touch exercise raised self-reported shared activities right away but not activities as rated by observers, and raised them over the next week only for people who did not usually do such activities.",
+          "examines": "whether affectionate touch increases shared positive activities.",
+          "whyIncluded": "a pairing of a diary study and an experiment with mixed results."
+        },
+        {
+          "title": "Feeling Understood and Affectionate Touch",
+          "type": "paper",
+          "source": "Jolink TA, et al. — Personality and Social Psychology Bulletin, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33736544/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers what comes before affection in couples. In a combined analysis of 842 people and 3 studies using observed behavior and daily reports, people who felt their partner was responsive showed more affectionate touch, and in one study touch predicted that the partner saw them as more responsive the next day. All of the data are correlational, and the next-day link did not hold after accounting for relationship satisfaction.",
+          "examines": "whether feeling understood predicts affectionate touch, and the reverse.",
+          "whyIncluded": "a multi-study set on responsiveness and touch, with a next-day link the authors describe as uncertain."
+        },
+        {
+          "title": "Hugs and Mood on Days With Conflict",
+          "type": "paper",
+          "source": "Murphy MLM, et al. — PLoS One, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30281606/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers whether a hug relates to how a hard day feels. In 404 adults interviewed every evening for 14 days, days with both a conflict and a hug showed a smaller drop in good mood and a smaller rise in bad mood than conflict days without one, and a smaller rise in bad mood the next day, with no differences between women and men. The study did not record who the hug or the conflict was with, or which came first, and the authors describe the results as correlational.",
+          "examines": "whether receiving a hug relates to mood on days with conflict.",
+          "whyIncluded": "a nightly interview study of hugs in everyday life."
+        },
+        {
+          "title": "Love and Affectionate Touch Across Countries",
+          "type": "paper",
+          "source": "Sorokowska A, et al. — Scientific Reports, 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37015974/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers whether affection and love go together across cultures. In 2 studies with 7,880 participants, most of them in a survey across 37 countries, people who reported more love for their partner also reported more kinds of affectionate touch in the past week, such as hugging, stroking, and kissing. The association was small, and it is survey data, so it shows that the two occur together and not that one produces the other.",
+          "examines": "whether reported love relates to affectionate touch in many countries.",
+          "whyIncluded": "a large cross-cultural survey."
+        },
+        {
+          "title": "Health Effects of Touch Interventions",
+          "type": "paper",
+          "source": "Packheiser J, et al. — Nature Human Behaviour, 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38589702/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers what controlled studies of touch find for health and mood. The review pooled 137 studies, 85 of them in adults, and reported medium-sized reductions in pain, feelings of depression, and anxiety in adults compared with no touch, with smaller mental health effects in healthy people than in patients. The authors note signs of small-study bias, and many studies tested massage or touch from a professional rather than affection between partners.",
+          "examines": "the pooled mental and physical effects of touch interventions.",
+          "whyIncluded": "a preregistered meta-analysis of touch versus no touch."
+        },
+        {
+          "title": "Partner Embraces and the Stress Response",
+          "type": "paper",
+          "source": "Berretz G, et al. — PLoS One, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35584124/",
+          "capsule": "Husband Field Guide research surfaced this report because it covers whether a hug before a stressful task changes the body's response. In an experiment with 76 people in romantic relationships, women who embraced their partner before a stress test had a smaller cortisol response than women who did not, while no such effect appeared in men, and blood pressure and mood did not differ between the groups. It was a single lab session, so it does not show effects over time.",
+          "examines": "whether a short embrace changes cortisol, blood pressure, and mood under stress.",
+          "whyIncluded": "an experiment with different results for women and men."
         }
       ]
     }

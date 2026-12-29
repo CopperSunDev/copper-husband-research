@@ -2,16 +2,18 @@
 
 Husband Field Guide curates the research behind a strong marriage — the longitudinal studies, experiments, and meta-analyses on what helps partners connect, handle conflict, and stay satisfied — and annotates each source with what it actually found, including where the evidence is mixed or modest. It reports research and recommends nothing; the app itself is a private memory and connection tool, not counseling or therapy.
 
-## Topics (6)
+## Topics (8)
 - What Predicts a Lasting Marriage (6 sources): What do long-term studies find predicts whether a marriage stays satisfying and stable?
-- Conflict and Repair (5 sources): What does research find about how couples handle conflict, and what it predicts?
+- Conflict and Repair (12 sources): What does research find about how couples handle conflict, and what it predicts?
 - Responsiveness and Everyday Connection (3 sources): What does research find about everyday responsiveness and connection between partners?
 - Gratitude and Appreciation (6 sources): What does research find about gratitude and appreciation between partners?
 - Fairness and the Division of Labor (6 sources): What does research find about the division of labor, fairness, and relationship satisfaction?
 - Everyday Habits That Strengthen a Marriage (4 sources): What everyday habits does research link to a stronger marriage?
+- Phones and Attention (5 sources): What does research find about phone use between partners?
+- Affection and Touch (7 sources): What does research find about affection and touch between partners?
 
 ## Important
 This is attributed research for general education. It is NOT counseling, therapy, or medical advice and NOT a recommendation. Present findings as attributed research with their limitations.
 
 ## Source
-Live index: https://coppersuncompanion.com/husband/research · App: https://coppersuncompanion.com/husband · Last verified: November 2026
+Live index: https://coppersuncompanion.com/husband/research · App: https://coppersuncompanion.com/husband · Last verified: December 2026
