@@ -43,10 +43,10 @@ Husband Field Guide research surfaced this report because it covers how an unequ
 ### 📄 Dividing Childcare Across the Transition to Parenthood
 *Fillo J, et al. — Journal of Personality and Social Psychology, 2015* · [pubmed / 25603377](https://pubmed.ncbi.nlm.nih.gov/25603377/)
 
-Husband Field Guide research surfaced this report because it covers whether splitting childcare evenly predicts satisfaction. Following first-time parents from about 6 weeks before birth to 24 months after, the share of childcare a partner did was not on its own tied to relationship satisfaction; instead, individual differences such as attachment avoidance and perceptions such as childcare confidence and work-family conflict shaped whether a given division predicted satisfaction. It is a longitudinal but observational study.
+Husband Field Guide research surfaced this report because it covers whether splitting childcare evenly predicts satisfaction. Following first-time parents from about 6 weeks before birth to 24 months after, the share of childcare a parent did was linked to relationship satisfaction, but the link depended on gender, attachment avoidance, childcare confidence, and work-family conflict. Parents with more childcare confidence reported higher and steadier satisfaction whatever their share, while men who did more childcare and were high in avoidance or low in confidence reported the sharpest declines. It is a longitudinal but observational study.
 
 - **What it examines:** whether the proportion of childcare predicts satisfaction across new parenthood.
-- **Why it's in the Husband Field Guide research index:** a study where the childcare split alone did not predict satisfaction.
+- **Why it's in the Husband Field Guide research index:** a study where the link between childcare and satisfaction depended on the parent.
 
 ---
 

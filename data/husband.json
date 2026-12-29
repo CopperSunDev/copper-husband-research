@@ -17,7 +17,7 @@
           "type": "paper",
           "source": "Joel S, et al. — PNAS, 2020",
           "url": "https://pubmed.ncbi.nlm.nih.gov/32719123/",
-          "capsule": "Husband Field Guide research surfaced this report because it covers which factors most reliably predict relationship quality. Pooling 43 longitudinal datasets from 29 laboratories, this machine-learning analysis found that a person's own relationship-specific perceptions — how committed, appreciative, and satisfied they felt their partner was — predicted up to 45% of the variance in relationship quality at the start and up to 18% by each study's end, while individual personality traits predicted 21% and 12%. A person's own perceptions mattered two to four times more than their partner's self-reported traits, and the models still left most of the long-term variance unexplained.",
+          "capsule": "Husband Field Guide research surfaced this report because it covers which factors most reliably predict relationship quality. Pooling 43 longitudinal datasets from 29 laboratories, this machine-learning analysis found that relationship-specific measures predicted up to 45% of the variance in relationship quality at the start and up to 18% by each study's end, while individual traits predicted 21% and 12%. The top relationship-specific measures were perceived partner commitment, appreciation for one's partner, sexual satisfaction, perceived partner satisfaction, and conflict. A person's own reports predicted two to four times more variance than their partner's reports, and change in relationship quality over time was largely unpredictable.",
           "examines": "which measured factors best predict relationship quality across dozens of longitudinal datasets.",
           "whyIncluded": "a pooled machine-learning analysis of self-report predictors across 43 datasets."
         },
@@ -87,7 +87,7 @@
           "type": "paper",
           "source": "Ross JM, et al. — Journal of Personality and Social Psychology, 2019",
           "url": "https://pubmed.ncbi.nlm.nih.gov/30321045/",
-          "capsule": "Husband Field Guide research surfaced this report because it covers whether 'bad' conflict patterns are universally bad. Across two samples — 515 couples over 18 months and 431 couples assessed across follow-ups to 27 months — the demand-withdraw pattern was linked to worse outcomes for higher-resource couples, but withdrawal was linked to more stable wives' satisfaction, protecting against decline, when socioeconomic risk was high. The association depended on couples' circumstances rather than being fixed; both samples are observational.",
+          "capsule": "Husband Field Guide research surfaced this report because it covers whether 'bad' conflict patterns are universally bad. Across two samples — 515 couples over 18 months and 431 couples assessed across follow-ups to 27 months — wives' demands met by husbands' withdrawal were linked in the first sample to declines in wives' satisfaction among higher-resource couples, but to more stable wives' satisfaction when socioeconomic risk was high. The second sample showed a similar pattern from visit to visit, but its result for change over time was not statistically significant. Overall, wives in the second sample were less satisfied at times when husbands withdrew more than usual. The association depended on couples' circumstances rather than being fixed; both samples are observational.",
           "examines": "whether the effect of demand-withdraw depends on socioeconomic context.",
           "whyIncluded": "a study where a classic 'toxic' pattern reversed by context."
         },
@@ -96,7 +96,7 @@
           "type": "paper",
           "source": "McNulty JK, Russell VM — Journal of Personality and Social Psychology, 2010",
           "url": "https://pubmed.ncbi.nlm.nih.gov/20307131/",
-          "capsule": "Husband Field Guide research surfaced this report because it covers when directness during conflict helps versus harms. In 2 longitudinal newlywed studies, direct negative problem-solving — blame, commands, rejection — predicted steeper satisfaction declines when problems were minor but more stable satisfaction when problems were severe, an effect mediated by changes in the problems' severity; indirect negativity was associated with stably lower satisfaction regardless of problem severity. The studies are observational samples of newlyweds.",
+          "capsule": "Husband Field Guide research surfaced this report because it covers when directness during conflict helps versus harms. In 2 longitudinal newlywed studies, direct negative problem-solving — blame, commands, rejection — predicted steeper declines in a spouse's own satisfaction when problems were minor but more stable satisfaction when problems were severe, an effect mediated by changes in the problems' severity; indirect negativity was associated with stably lower satisfaction regardless of problem severity. The studies are observational samples of newlyweds.",
           "examines": "whether direct negativity helps or harms depending on problem severity.",
           "whyIncluded": "a study where blunt negativity tracked better outcomes for severe problems."
         },
@@ -105,7 +105,7 @@
           "type": "paper",
           "source": "Nguyen TP, et al. — Journal of Family Psychology, 2020",
           "url": "https://pubmed.ncbi.nlm.nih.gov/32077736/",
-          "capsule": "Husband Field Guide research surfaced this report because it covers whether communication quality matters equally for all couples. In 414 newlywed couples observed four times at 9-month intervals, rising negativity coincided with lower satisfaction for husbands only when they were under greater stress than usual, and weaker problem-solving was associated with lower satisfaction only among spouses with chronically high cumulative stress. The findings come from newlyweds and are concurrent associations, so they may not generalize or establish cause.",
+          "capsule": "Husband Field Guide research surfaced this report because it covers whether communication quality matters equally for all couples. In 414 newlywed couples observed four times at 9-month intervals, wives were less satisfied at times when the couple was more negative than usual, while for husbands the link appeared only when they were under greater stress than usual, and weaker problem-solving was associated with lower satisfaction only among spouses with chronically high cumulative stress. The findings come from newlyweds and are concurrent associations, so they may not generalize or establish cause.",
           "examines": "whether stress moderates when communication quality affects satisfaction.",
           "whyIncluded": "a study where communication mattered mainly under high stress."
         },
@@ -211,7 +211,7 @@
           "type": "paper",
           "source": "Bosisio M, et al. — Journal of Social and Personal Relationships, 2022",
           "url": "https://pubmed.ncbi.nlm.nih.gov/35872974/",
-          "capsule": "Husband Field Guide research surfaced this report because it covers how partners respond when the other shares good news. In 151 cohabiting couples filmed sharing positive events, self-reported and partner-perceived enthusiastic (active-constructive) responses were linked to the responder's own greater sexual satisfaction, perceived 'quiet but interested' responses were linked to lower satisfaction, and observed responses that undermined the good news were linked to lower sexual function — different ways of measuring the response related to different outcomes. It is a correlational lab study of 151 cohabiting couples.",
+          "capsule": "Husband Field Guide research surfaced this report because it covers how partners respond when the other shares good news. In 151 cohabiting couples filmed sharing positive events, self-reported and partner-perceived enthusiastic (active-constructive) responses were linked to the responder's own greater sexual satisfaction, people whose partners perceived them as 'quiet but interested' reported lower sexual satisfaction themselves, and observed responses that undermined the good news were linked to lower sexual function — different ways of measuring the response related to different outcomes. It is a correlational lab study of 151 cohabiting couples.",
           "examines": "how self-reported, perceived, and observed responses to good news relate to well-being.",
           "whyIncluded": "a study of how responses to a partner's good news relate to well-being."
         }
@@ -315,9 +315,9 @@
           "type": "paper",
           "source": "Fillo J, et al. — Journal of Personality and Social Psychology, 2015",
           "url": "https://pubmed.ncbi.nlm.nih.gov/25603377/",
-          "capsule": "Husband Field Guide research surfaced this report because it covers whether splitting childcare evenly predicts satisfaction. Following first-time parents from about 6 weeks before birth to 24 months after, the share of childcare a partner did was not on its own tied to relationship satisfaction; instead, individual differences such as attachment avoidance and perceptions such as childcare confidence and work-family conflict shaped whether a given division predicted satisfaction. It is a longitudinal but observational study.",
+          "capsule": "Husband Field Guide research surfaced this report because it covers whether splitting childcare evenly predicts satisfaction. Following first-time parents from about 6 weeks before birth to 24 months after, the share of childcare a parent did was linked to relationship satisfaction, but the link depended on gender, attachment avoidance, childcare confidence, and work-family conflict. Parents with more childcare confidence reported higher and steadier satisfaction whatever their share, while men who did more childcare and were high in avoidance or low in confidence reported the sharpest declines. It is a longitudinal but observational study.",
           "examines": "whether the proportion of childcare predicts satisfaction across new parenthood.",
-          "whyIncluded": "a study where the childcare split alone did not predict satisfaction."
+          "whyIncluded": "a study where the link between childcare and satisfaction depended on the parent."
         },
         {
           "title": "Egalitarianism, Housework, and Sexual Frequency",
@@ -358,7 +358,7 @@
           "type": "paper",
           "source": "Gable SL, et al. — Journal of Personality and Social Psychology, 2004",
           "url": "https://pubmed.ncbi.nlm.nih.gov/15301629/",
-          "capsule": "Husband Field Guide research surfaced this report because it covers how partners respond when one shares good news. Across 4 studies, sharing personal positive events with others was associated with higher daily positive affect and well-being beyond the event itself, and close relationships in which a partner typically responded actively and enthusiastically — rather than passively or dismissively — were associated with higher relationship well-being, including intimacy and daily marital satisfaction. The studies are correlational and based on self-report, so they describe associations rather than cause.",
+          "capsule": "Husband Field Guide research surfaced this report because it covers how partners respond when one shares good news. Across 4 studies, two found that sharing personal positive events with others was associated with higher daily positive affect and well-being beyond the event itself, and two found that close relationships in which a partner typically responded actively and enthusiastically — rather than passively or dismissively — were associated with higher relationship well-being, including intimacy and daily marital satisfaction. The studies are correlational and based on self-report, so they describe associations rather than cause.",
           "examines": "how responding actively and enthusiastically to a partner's good news relates to relationship well-being.",
           "whyIncluded": "a foundational set of studies on capitalization, responding to a partner's good news."
         },
@@ -376,7 +376,7 @@
           "type": "paper",
           "source": "Kurtz LE, Algoe SB — Personal Relationships, 2015",
           "url": "https://pubmed.ncbi.nlm.nih.gov/26957946/",
-          "capsule": "Husband Field Guide research surfaced this report because it covers how laughing together relates to a couple's well-being. Coding the spontaneous laughter of 71 heterosexual romantic couples during a recorded conversation about how they first met, the proportion of the conversation spent laughing simultaneously with the partner was uniquely associated with higher global relationship quality, closeness, and perceived social support, while controlling for all other laughter present. It is a single, small, cross-sectional sample, so it shows association rather than cause, and the evidence base for shared laughter is limited.",
+          "capsule": "Husband Field Guide research surfaced this report because it covers how laughing together relates to a couple's well-being. Coding the spontaneous laughter of 71 heterosexual romantic couples during a recorded conversation about how they first met, the proportion of the conversation spent laughing simultaneously with the partner was associated with greater closeness and perceived social support, while controlling for all other laughter present. It was not consistently associated with satisfaction, passion, or commitment, although it was among men. It is a single, small, cross-sectional sample of mostly happy couples, so it shows association rather than cause.",
           "examines": "how the share of simultaneous, shared laughter relates to relationship quality, closeness, and support.",
           "whyIncluded": "a study of shared laughter as a behavioral marker of relationship well-being."
         }

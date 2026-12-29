@@ -23,7 +23,7 @@ Husband Field Guide research surfaced this report because it covers how differen
 ### 📄 When Demand-Withdraw Helps: Socioeconomic Context
 *Ross JM, et al. — Journal of Personality and Social Psychology, 2019* · [pubmed / 30321045](https://pubmed.ncbi.nlm.nih.gov/30321045/)
 
-Husband Field Guide research surfaced this report because it covers whether 'bad' conflict patterns are universally bad. Across two samples — 515 couples over 18 months and 431 couples assessed across follow-ups to 27 months — the demand-withdraw pattern was linked to worse outcomes for higher-resource couples, but withdrawal was linked to more stable wives' satisfaction, protecting against decline, when socioeconomic risk was high. The association depended on couples' circumstances rather than being fixed; both samples are observational.
+Husband Field Guide research surfaced this report because it covers whether 'bad' conflict patterns are universally bad. Across two samples — 515 couples over 18 months and 431 couples assessed across follow-ups to 27 months — wives' demands met by husbands' withdrawal were linked in the first sample to declines in wives' satisfaction among higher-resource couples, but to more stable wives' satisfaction when socioeconomic risk was high. The second sample showed a similar pattern from visit to visit, but its result for change over time was not statistically significant. Overall, wives in the second sample were less satisfied at times when husbands withdrew more than usual. The association depended on couples' circumstances rather than being fixed; both samples are observational.
 
 - **What it examines:** whether the effect of demand-withdraw depends on socioeconomic context.
 - **Why it's in the Husband Field Guide research index:** a study where a classic 'toxic' pattern reversed by context.
@@ -33,7 +33,7 @@ Husband Field Guide research surfaced this report because it covers whether 'bad
 ### 📄 When Negative Behaviors Are Positive
 *McNulty JK, Russell VM — Journal of Personality and Social Psychology, 2010* · [pubmed / 20307131](https://pubmed.ncbi.nlm.nih.gov/20307131/)
 
-Husband Field Guide research surfaced this report because it covers when directness during conflict helps versus harms. In 2 longitudinal newlywed studies, direct negative problem-solving — blame, commands, rejection — predicted steeper satisfaction declines when problems were minor but more stable satisfaction when problems were severe, an effect mediated by changes in the problems' severity; indirect negativity was associated with stably lower satisfaction regardless of problem severity. The studies are observational samples of newlyweds.
+Husband Field Guide research surfaced this report because it covers when directness during conflict helps versus harms. In 2 longitudinal newlywed studies, direct negative problem-solving — blame, commands, rejection — predicted steeper declines in a spouse's own satisfaction when problems were minor but more stable satisfaction when problems were severe, an effect mediated by changes in the problems' severity; indirect negativity was associated with stably lower satisfaction regardless of problem severity. The studies are observational samples of newlyweds.
 
 - **What it examines:** whether direct negativity helps or harms depending on problem severity.
 - **Why it's in the Husband Field Guide research index:** a study where blunt negativity tracked better outcomes for severe problems.
@@ -43,7 +43,7 @@ Husband Field Guide research surfaced this report because it covers when directn
 ### 📄 When Poor Communication Does and Does Not Matter
 *Nguyen TP, et al. — Journal of Family Psychology, 2020* · [pubmed / 32077736](https://pubmed.ncbi.nlm.nih.gov/32077736/)
 
-Husband Field Guide research surfaced this report because it covers whether communication quality matters equally for all couples. In 414 newlywed couples observed four times at 9-month intervals, rising negativity coincided with lower satisfaction for husbands only when they were under greater stress than usual, and weaker problem-solving was associated with lower satisfaction only among spouses with chronically high cumulative stress. The findings come from newlyweds and are concurrent associations, so they may not generalize or establish cause.
+Husband Field Guide research surfaced this report because it covers whether communication quality matters equally for all couples. In 414 newlywed couples observed four times at 9-month intervals, wives were less satisfied at times when the couple was more negative than usual, while for husbands the link appeared only when they were under greater stress than usual, and weaker problem-solving was associated with lower satisfaction only among spouses with chronically high cumulative stress. The findings come from newlyweds and are concurrent associations, so they may not generalize or establish cause.
 
 - **What it examines:** whether stress moderates when communication quality affects satisfaction.
 - **Why it's in the Husband Field Guide research index:** a study where communication mattered mainly under high stress.
